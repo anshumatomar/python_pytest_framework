@@ -1,0 +1,8 @@
+pytest -m smoke #to run smoke test
+pytest -n 2 #to run in parallel
+pytest -n auto #to auto detect browser and run the code parallel
+pytest --browser_name firefox #to run the code in mentioned browser
+pytest --html=reports/report.html #to generate the code's html report
+pytest -n 2 -m smoke --browser_name firefox --html=reports/report.html
+
+pytest #to run the all test file across the project

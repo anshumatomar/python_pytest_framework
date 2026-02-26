@@ -6,3 +6,7 @@ pytest --html=reports/report.html #to generate the code's html report
 pytest -n 2 -m smoke --browser_name firefox --html=reports/report.html
 
 pytest #to run the all test file across the project
+
+python --last-failed
+
+#to reverse the string [::-1]
